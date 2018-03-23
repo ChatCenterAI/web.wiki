@@ -44,7 +44,6 @@ ChatCenter Aiで使える「自動化ルール」は、**あらかじめ定め�
 “**「（顧客ファネルが）回答待ち」かつ「まだ回答は来ないですか？」というメッセージを送ってきたら**” といった条件も設定が可能です。
 
 ![自動化ルール作成画面](https://drive.google.com/drive/u/1/folders/1kj01h_-NsjuHinZBW5T-N_Hvih8rTWMR)
-![自動化ルール作成画面](https://drive.google.com/drive/u/1/folders/1kj01h_-NsjuHinZBW5T-N_Hvih8rTWMR)
 
 ### 自動化ルールのEvent（タイミング）を設定
 
