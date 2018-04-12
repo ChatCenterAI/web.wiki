@@ -270,47 +270,47 @@ ChatCenter Aiの自動化ルールでは、以下の関数や演算子を用い�
 ```sql
 -- Pattern-1
 ON <event>
-IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
-ELSE <condition 2> DO <action4> AND DO <action5> AND DO <action6>
+IF <condition1> DO <action1> AND DO <action2> AND DO <action3>
+ELSE <condition2> DO <action4> AND DO <action5> AND DO <action6>
 
 -- Pattern-2
 ON <event>
-IF <condition 1> DO <action1> THEN DO <action2> THEN DO <action3>
-ELSE <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
+IF <condition1> DO <action1> THEN DO <action2> THEN DO <action3>
+ELSE <condition2> DO <action4> THEN DO <action5> THEN DO <action6>
 
 -- Pattern-3
 ON <event>
-IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
-ELSE <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
+IF <condition1> DO <action1> AND DO <action2> AND DO <action3>
+ELSE <condition2> DO <action4> THEN DO <action5> THEN DO <action6>
 
 -- Pattern-4
 ON <event>
-IF <condition 1> DO <action1> THEN DO <action2> THEN DO <action3>
-ELSE <condition 2> DO <action4> AND DO <action5> AND DO <action6>
+IF <condition1> DO <action1> THEN DO <action2> THEN DO <action3>
+ELSE <condition2> DO <action4> AND DO <action5> AND DO <action6>
 
 -- Pattern-5
 ON <event>
-IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
-ELIF <condition 2> DO <action4> AND DO <action5> AND DO <action6>
-ELSE DO <action 7> AND DO <action8> AND DO <action9>
+IF <condition1> DO <action1> AND DO <action2> AND DO <action3>
+ELIF <condition2> DO <action4> AND DO <action5> AND DO <action6>
+ELSE DO <action7> AND DO <action8> AND DO <action9>
 
 -- Pattern-6
 ON <event>
-IF <condition 1> DO <action1> THEN <action2> THEN <action3>
-ELIF <condition 2> DO <action4> THEN <action5> THEN <action6>
-ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+IF <condition1> DO <action1> THEN <action2> THEN <action3>
+ELIF <condition2> DO <action4> THEN <action5> THEN <action6>
+ELSE DO <action7> THEN DO <action8> THEN DO <action9>
 
 -- Pattern-7
 ON <event>
-IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
-ELIF <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
-ELSE DO <action 7> AND DO <action8> AND DO <action9>
+IF <condition1> DO <action1> AND DO <action2> AND DO <action3>
+ELIF <condition2> DO <action4> THEN DO <action5> THEN DO <action6>
+ELSE DO <action7> AND DO <action8> AND DO <action9>
 
 -- Pattern-8
 ON <event>
-IF <condition 1> DO <action1> THEN <action2> THEN <action3>
-ELIF <condition 2> DO <action4> AND <action5> AND <action6>
-ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+IF <condition1> DO <action1> THEN <action2> THEN <action3>
+ELIF <condition2> DO <action4> AND <action5> AND <action6>
+ELSE DO <action7> THEN DO <action8> THEN DO <action9>
 ```
 
 ただし、以下のような条件式を指定することはできません。
@@ -318,9 +318,9 @@ ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
 ```sql
 -- Pattern-9
 ON <event>
-IF <condition 1> DO <action1> AND <action2> THEN <action3>
-ELIF <condition 2> DO <action4> THEN <action5> AND <action6>
-ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+IF <condition1> DO <action1> AND <action2> THEN <action3>
+ELIF <condition2> DO <action4> THEN <action5> AND <action6>
+ELSE DO <action7> THEN DO <action8> THEN DO <action9>
 ```
 
 <!-- 例えば、Condition（付帯状況）を次のように複数指定することができます。
