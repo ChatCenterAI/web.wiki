@@ -315,7 +315,7 @@ ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
 
 ただし、以下のような条件式を指定することはできません。
 
-```
+```sql
 -- Pattern-9
 ON <event>
 IF <condition 1> DO <action1> AND <action2> THEN <action3>
