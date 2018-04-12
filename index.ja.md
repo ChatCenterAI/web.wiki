@@ -149,18 +149,25 @@ ChatCenter Ai上には、次の4種類のユーザーが存在しています。
 
 <a name="inbox"></a>
 ## 3-3. 受信箱
-**受信箱**は、カスタマーとのメッセージの送受信をし、カスタマーと会話ルームに関する情報について確認し、管理するための場所です。
+画面最下部の左側のタブから開くことができる**受信箱**は、カスタマーとのメッセージの送受信をし、カスタマーと会話ルームに関する情報について確認し、管理するための場所です。左から3つの画面により構成しています。
 
-### 3-3-1. 会話リスト
-会話一覧を表示することで、未対応・対応済を確認することができます。**詳細は現在作成中です。**
+1. 会話リスト
+2. 会話内容
+3. 会話とカスタマーに関する詳細（右メニュー）
 
 ![受信箱](images/inbox.png)
 
-### 3-3-2. 会話内容
-**詳細は現在作成中です。**
+### 3-3-1. 会話リスト
+受信箱の左手には、**会話リスト**が表示されます。ここでは、会話一覧と、それぞれの会話に関する概要を確認することができます。
 
-### 3-3-3. 会話とカスタマーに関する詳細（右メニュー）
-**詳細は現在作成中です。**
+また、会話の表示することで、未対応・対応済を確認することができます。
+
+
+### 3-3-2. 会話内容
+受信箱の中央には、会話リストで選択された**会話内容**が表示されます。ここでは、
+
+### 3-3-3. 会話内容とカスタマーに関する詳細（右メニュー）
+受信箱の右手には、会話リストで選択された**会話内容とカスタマーに関する詳細**が表示されます。通称**右メニュー**と呼んでいます。ここでは、
 
 
 <a name="template"></a>
@@ -224,22 +231,131 @@ ChatCenter Ai上には、次の4種類のユーザーが存在しています。
 
 <a name="automation_rule"></a>
 ## 3-5. 自動化ルール
-ChatCenter Aiで使える「自動化ルール」は、**あらかじめ定めたルール** によって発動する形式になっており、ルールの基本的な考え方は以下のとおりです。
+ChatCenter Aiでは、「自動化ルール」を設定することにより、あらかじめ定めたルールによって自動でメッセージを送信することができます。
 
 |  項目  |   概要   |  例  |
 |:---|:---|:---|
-|  Event（タイミング）   |  その自動化ルールが発動されるタイミングを指定   |  “オペレータにメッセージが届いた際に“  |
-|  Condition（実行条件）   |   Eventの状態になった上で、Actionを発動させる条件を指定  |  “18:00～翌7:00の間にメッセージが届いたら”  |
-|  Action（アクション）   |   実行するアクションを指定  |  “「時間外です」というメッセージを送信する” |
-
+|  Event（イベント）   |  自動化ルールが発動されるタイミングを指定することができます。   |  “オペレータにメッセージが届いた際に“  |
+|  Condition（付帯状況）   |   Eventが発生した際に、Actionを発動させる条件を指定することができます。  |  “18:00～翌7:00の間にメッセージが届いたら”  |
+|  Action（命令）   |   特定のCondtionでEventが発生した際に実行する命令を指定ことができます。  |  “「時間外です」というメッセージをテンプレートから送信する” |
 
 上記の項目を順番に設定していくことで、一つの自動化ルールが完成します。実運用上は、これらの自動化ルールをいくつも組み合わせていくことで、「botによる会話」のように自動対応したり、問い合わせの種類を分類するなどの対応を行ったりできます
 
-なお、Condition(実行条件)は複数設定することができるため、
-“**「夜中」かつ「特定のメッセージ」を送ってきたら**”  や、
-“**「（顧客ファネルが）回答待ち」かつ「まだ回答は来ないですか？」というメッセージを送ってきたら**” といった条件も設定が可能です。
+### 関数と演算子
+ChatCenter Aiの自動化ルールでは、以下の関数や演算子を用いて、自動化ルールを柔軟に構成することができます。
 
-![自動化ルール作成画面](images/Automation_rules.png)
+#### 条件式
+以下の句を用いて、自動化ルールの基本的な条件式を指定できます。
+
+|  項目  |   概要   |
+|:---|:---|:---|
+|  ON   |  Eventを指定します。   |
+|  IF   |   Conditionを指定します。   |
+|  DO   |   Actionを指定します。   |
+
+条件式は、以下の句を用いて制御できます。
+
+|  項目  |   概要   |   利用可能箇所   |
+|:---|:---|:---|
+|  AND   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。すべてを同時に評価します。   |  ON, IF, DO   |
+|  OR   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。2つのEventもしくはConditionのうち、どちらか一方が真の場合にActionを実行します。  |  ON, IF   |
+|  XOR   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。2つのEventもしくはConditionどちらも偽の場合にActionを実行します。    |  ON, IF   |
+|  THEN   |   複数のEvent、Condition、Actionを一つの条件式内に指定する際に使用します。指定された順番ですべてのActionを実行します。   |  DO   |
+|  ALWAYS   |   Conditionがない場合に指定します。   |  -   |
+|  ELIF   |   複数のConditionを一つの条件式内に指定する際に使用します。必ずIFの後で使用します。2回以上利用可能です。   |  IF   |
+|  ELSE   |   一つ以上のConditionを用いた条件式内で、その条件に該当しない場合を指定する際に使用します。必ずIFかELIFの後で使用します。   |  IF   |
+
+以下のような、条件式を指定することができます。
+
+```sql
+-- Pattern-1
+ON <event>
+IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
+ELSE <condition 2> DO <action4> AND DO <action5> AND DO <action6>
+
+-- Pattern-2
+ON <event>
+IF <condition 1> DO <action1> THEN DO <action2> THEN DO <action3>
+ELSE <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
+
+-- Pattern-3
+ON <event>
+IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
+ELSE <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
+
+-- Pattern-4
+ON <event>
+IF <condition 1> DO <action1> THEN DO <action2> THEN DO <action3>
+ELSE <condition 2> DO <action4> AND DO <action5> AND DO <action6>
+
+-- Pattern-5
+ON <event>
+IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
+ELIF <condition 2> DO <action4> AND DO <action5> AND DO <action6>
+ELSE DO <action 7> AND DO <action8> AND DO <action9>
+
+-- Pattern-6
+ON <event>
+IF <condition 1> DO <action1> THEN <action2> THEN <action3>
+ELIF <condition 2> DO <action4> THEN <action5> THEN <action6>
+ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+
+-- Pattern-7
+ON <event>
+IF <condition 1> DO <action1> AND DO <action2> AND DO <action3>
+ELIF <condition 2> DO <action4> THEN DO <action5> THEN DO <action6>
+ELSE DO <action 7> AND DO <action8> AND DO <action9>
+
+-- Pattern-8
+ON <event>
+IF <condition 1> DO <action1> THEN <action2> THEN <action3>
+ELIF <condition 2> DO <action4> AND <action5> AND <action6>
+ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+```
+
+ただし、以下のような条件式を指定することはできません。
+
+```
+-- Pattern-9
+ON <event>
+IF <condition 1> DO <action1> AND <action2> THEN <action3>
+ELIF <condition 2> DO <action4> THEN <action5> AND <action6>
+ELSE DO <action 7> THEN DO <action8> THEN DO <action9>
+```
+
+<!-- 例えば、Condition（付帯状況）を次のように複数指定することができます。
+“**「夜中」かつ「特定のメッセージ」を送ってきたら**”  や、
+“**「（顧客ファネルが）回答待ち」かつ「まだ回答は来ないですか？」というメッセージを送ってきたら**” といった条件も設定が可能です。-->
+
+#### 比較演算子
+通常の比較演算子が使用できます。
+
+|  項目  |   概要   |
+|:---|:---|:---|
+|  ==   |   等しい   |
+|  !=   |   等しくない   |
+|  >   |   小なり   |
+|  <   |   大なり   |
+|  <=   |   等しいかそれ以下   |
+|  >=   |   等しいかそれ以上   |
+
+#### 比較演算子
+通常の比較演算子が使用できます。
+
+|  項目  |   概要   |  例  |
+|  THEN   |   できます。   |
+
+#### 算術演算子
+以下の算術演算子が使用できます。
+
+|  項目  |   概要   |
+|:---|:---|:---|
+|  +   |   和   |
+|  -   |   差   |
+|  *   |   積   |
+|  /   |   商（整数の割り算では余りを切り捨て）   |
+
+<!-- ![自動化ルール作成画面](images/Automation_rules.png) -->
 
 ### 3-5-1. 自動化ルールのEvent（タイミング）を設定
 
