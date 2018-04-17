@@ -3,6 +3,6 @@
 * [English version](index.en)
 * [日本語版](index.ja)
 
-# recommended environment
+# Recommended environment
  
-* [日本語版](Recommended_environment.ja)
+* [日本語版](recommended_environment.ja)
