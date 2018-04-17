@@ -9,9 +9,9 @@
 |HTML      |120  |true    |
 
 
-| | OS | Edge | Chrome | Firefox | Safari | Opera |
-| :--- | :--- | :--- | :--- 　| :--- 　| :--- |
-|PC|Windows　7|●|●|●|　|　|
+|Name      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      | 
+|:---------|:---------|:---------|:---------|:---------|:---------|
+|PC      |Windows7      |●      |●      |●      |      |      |
 |PC|Windows　8|●|●|●|　|　|
 |PC|Windows　8.1|●|●|●|　|　|
 |PC|Windows　10|●|●|●|　|　|
