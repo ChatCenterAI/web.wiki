@@ -9,10 +9,10 @@
 |HTML      |120  |true    |
 
 
-|Name      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      | 
+|      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      | 
 |:---------|:---------|:---------|:---------|:---------|:---------|:---------|
 |PC      |Windows7      |●      |●      |●      |      |      |
-
+|PC　　　　|Windows　8　　　　|●　　　　|●　　　　|●　　　　|　　　　　|　　　　　|
 
 
 |PC      |Windows7      |●      |●      |●      |      |      |
