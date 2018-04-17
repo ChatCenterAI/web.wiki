@@ -1,8 +1,8 @@
 # 推奨環境について
 
 
-||OS|Edge|Chrome|Firefox|Safari|Opera|
-|:---|:---|:---|:---　|:---　|:---|
+| | OS | Edge | Chrome | Firefox | Safari | Opera |
+| :--- | :--- | :--- | :--- 　| :--- 　| :--- |
 |PC|Windows　7|●|●|●|　|　|
 |PC|Windows　8|●|●|●|　|　|
 |PC|Windows　8.1|●|●|●|　|　|
