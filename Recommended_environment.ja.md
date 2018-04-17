@@ -7,7 +7,7 @@
 |PC　　　　|Windows８　　　　|●　　　　|●　　　　|●　　　　|　　　　　|　　　　　|
 |PC|Windows8.1|●|●|●|　|　|
 |PC|Windows10|●|●|●|　|　|
-|PC|MacOSX　Lion　version　10.7, released　in　2011 |	●| |●| | |
+|PC|MacOSX　Lion　version　10.7, released　in 2011 |	●| |●| | |
 |PC|OSX Mountain　Lion　version　10.8, released　in　2012|●| |●| | |
 |PC|OSX Mavericks　version　10.9, released　in　2013|●||●|||
 |PC|OSX Yosemite　version　10.10, released　in　2014|●||●|||
