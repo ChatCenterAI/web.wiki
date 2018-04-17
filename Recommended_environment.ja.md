@@ -14,6 +14,6 @@
 |PC|OS X El Capitan　version　10.11, released　in 2015|●||●|||
 |PC|macOS Sierra version　10.12, released　in 2016|●||●|||
 |PC|macOS High Sierra　version　10.13, released　in 2017|●||●|||
-|iPhone|iOS （iOS　9.0 or later）|	|●||●||
-|iPad|iOS （iOS9.0 or later）|	|●||●||
+|iPhone|iOS（iOS　9.0 or later）|	|●||●||
+|iPad|iOS（iOS9.0 or later）|	|●||●||
 |　Android　搭載端末|Android （4.4-Kitkat or later）||●|||●|
