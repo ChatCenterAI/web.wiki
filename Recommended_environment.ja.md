@@ -11,7 +11,7 @@
 
 |Name      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      | 
 |:---------|:---------|:---------|:---------|:---------|:---------|:---------|
-|Name      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      |
+|PC      |Windows7      |●      |●      |●      |      |      |
 
 
 
