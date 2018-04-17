@@ -12,11 +12,7 @@
 |      |OS      |Edge      |Chrome      |Firefox      |Safari      |Opera      | 
 |:---------|:---------|:---------|:---------|:---------|:---------|:---------|
 |PC      |Windows7      |●      |●      |●      |      |      |
-|PC　　　　|Windows　8　　　　|●　　　　|●　　　　|●　　　　|　　　　　|　　　　　|
-
-
-|PC      |Windows7      |●      |●      |●      |      |      |
-|PC|Windows　8|●|●|●|　|　|
+|PC　　　　|Windows８　　　　|●　　　　|●　　　　|●　　　　|　　　　　|　　　　　|
 |PC|Windows　8.1|●|●|●|　|　|
 |PC|Windows　10|●|●|●|　|　|
 |PC|Mac　OS　X　Lion　version　10.7, released in 2011 |	●| |●| | |
