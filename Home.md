@@ -1,4 +1,8 @@
-# Table of Contents
+# ChatCente Ai Docs
  
 * [English version](index.en)
 * [日本語版](index.ja)
+
+# ChatCente Ai Docs
+ 
+* [English version](index.en)
