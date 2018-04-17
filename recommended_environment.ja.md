@@ -1,7 +1,7 @@
 # 推奨環境について
 ChatCenter Aiの推奨環境は下記になります。
 
-|    |OS    |Edge    |Chrome    |Firefox    |Safari    |Opera    | 
+|    |OS    |Edge    |Chrome    |Firefox    |Safari    |Androidブラウザ    | 
 |:--------|:--------|:--------|:--------|:--------|:--------|:--------|
 |PC      |Windows 7      |●      |●      |●      |      |      |
 |PC　　　　|Windows ８　　　　|●　　　　|●　　　　|●　　　　|　　　　　|　　　　　|
