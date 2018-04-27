@@ -2,22 +2,22 @@
 ChatCenter Aiの推奨環境は下記のとおりです。
 
 ## PC
-* Edge **version ???**
-* Chrome **version ???**
-* Firefox **version ???**
+* Edge **version newest**
+* Chrome **version newest**
+* Firefox **version newest**
 
 ## Mac
-* Safari **version ???**
-* Chrome **version ???**
-* Firefox **version ???**
+* Safari **version newest**
+* Chrome **version newest**
+* Firefox **version newest**
 
 ## iPhone, iPad
-* Safari **version ???**
-* Chrome **version ???**
+* Safari **version newest**
+* Chrome **version newest**
 
 ## Android　搭載端末
-* Chrome **version ???**
-* Android Browser **version ???**
+* Chrome **version newest**
+* Android Browser **version newest**
 
 ## 以下削除予定
 |    |OS    |Edge    |Chrome    |Firefox    |Safari    |Androidブラウザ    | 
