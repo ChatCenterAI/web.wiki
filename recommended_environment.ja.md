@@ -6,5 +6,5 @@ ChatCenter Aiの推奨環境は下記のとおりです。
 |:--------|:--------|:--------|:--------|:--------|:--------|:--------|
 |PC      |Windows 7 or later      |最新版      |最新版      |最新版      |🚫      |🚫      |
 |Mac|MacOS X 10.7 or later ||最新版|最新版|🚫 |🚫 |
-|iPhone, iPad|iOS 9.0 or later）|🚫	|最新版||最新版||
-|Android　搭載端末|Android 4.4-Kitkat or later）|🚫|最新版|||最新版|
+|iPhone, iPad|iOS 9.0 or later）|🚫	|最新版||最新版|🚫|
+|Android　搭載端末|Android 4.4-Kitkat or later）|🚫|最新版|🚫|🚫|最新版|
