@@ -17,8 +17,9 @@ English version can be found [here](index.en).
 	* [3-4. テンプレート](#template)
 	* [3-5. 自動化ルール](#automation_rule)
 	* [3-6. サジェスチョン](#suggestion)
-	* [3-7. チーム管理](#manage_team)
-	* [3-8. アカウント管理](#manage_account)
+	* [3-7. ファネル](#funnel)
+	* [3-8. チーム管理](#manage_team)
+	* [3-9. アカウント管理](#manage_account)
 * [4. 次のステップ](#next_steps)
 
 
@@ -408,7 +409,7 @@ ELSE DO <action7> THEN DO <action8> THEN DO <action9>
 
 
 
-<a name="suggestion"></a>
+<a name="funnel"></a>
 ## 3-7. ファネル
 ChatCenter Aiには、ゲストの状態を管理する「ファネル」機能が備わっています。ファネルを活用することで、キャンペーン等を作成し、コンバージョンの計測が可能になります。
 
@@ -438,7 +439,6 @@ ChatCenter Aiには、ゲストの状態を管理する「ファネル」機能�
 お客様から自発的に発言をしてきた際に自動で返信するためにファネルを利用します。下記のとおり自動化ルールを設定してください。
 
 ![作成完了](images/Funnel_05.png)
-
 
 
 <a name="manage_team"></a>
